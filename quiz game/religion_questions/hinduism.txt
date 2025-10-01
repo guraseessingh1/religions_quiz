@@ -1,0 +1,5 @@
+What is the holy book of Hinduism?,Bible,Quran,Vedas,Guru Granth Sahib,3
+Who is a major deity in Hinduism?,Jesus,Allah,Brahma,Muhammad,3
+Where do Hindus worship?,Church,Mosque,Temple,Gurdwara,3
+What festival celebrates lights?,Eid,Holi,Diwali,Christmas,3
+What is karma?,A god,Life cycle,Spiritual law,Celebration,3

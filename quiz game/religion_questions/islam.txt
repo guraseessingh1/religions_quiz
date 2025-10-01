@@ -1,0 +1,5 @@
+What is the holy book of Islam?,Vedas,Quran,Bible,Guru Granth Sahib,2
+Which city is most sacred in Islam?,Jerusalem,Mecca,Rome,Delhi,2
+What is the place of worship in Islam?,Church,Temple,Mosque,Gurdwara,3
+Who is the final prophet in Islam?,Jesus,Buddha,Muhammad,Guru Nanak,3
+What is Ramadan?,A prayer,A pilgrimage,A month of fasting,A holiday,3

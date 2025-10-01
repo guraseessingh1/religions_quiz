@@ -1,0 +1,5 @@
+Who is the founder of Christianity?,Muhammad,Guru Nanak,Jesus Christ,Krishna,3
+What is the holy book of Christianity?,Bible,Quran,Torah,Vedas,1
+What is the Christian day of worship?,Friday,Saturday,Sunday,Monday,3
+Where do Christians worship?,Mosque,Church,Temple,Gurdwara,2
+What is Christmas?,Jesus birth,Easter,Last Supper,Judgment Day,1
